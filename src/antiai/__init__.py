@@ -42,7 +42,7 @@ from .core.exceptions import (
     WatermarkError,
 )
 from .core.format_spec import AntiAIHeader, ColorMode, ProtectionFlags
-from .protection.adversarial import AdversarialProtection
+from .protection.adversarial import AdversarialConfig, AdversarialProtection
 from .protection.watermark import InvisibleWatermark
 from .validation.verify import ProtectionVerifier
 
@@ -62,6 +62,7 @@ __all__ = [
     "ProtectionVerifier",
     # Protection
     "AdversarialProtection",
+    "AdversarialConfig",
     "InvisibleWatermark",
     # Format
     "AntiAIHeader",

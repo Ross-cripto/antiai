@@ -151,6 +151,27 @@ print(f"Similarity: {comparison['similarity_percent']:.1f}%")
 print(f"Likely same image: {comparison['likely_same_image']}")
 ```
 
+## 🛠️ Tools
+
+The `examples/` folder includes ready-to-use tools:
+
+| Tool | Description |
+|------|-------------|
+| `viewer.py` | Minimalist GUI viewer for `.antiAI` files (Tkinter) |
+| `protect.py` | CLI tool for protecting images |
+| `demo.py` | Interactive demonstration of all features |
+
+```bash
+# View a protected image
+python examples/viewer.py
+
+# Protect an image from command line
+python examples/protect.py input.jpg -o output.antiAI --level 7
+
+# Run interactive demo
+python examples/demo.py
+```
+
 ## 🛡️ Protection Levels
 
 | Level | Strength | Use Case | Quality Impact |
@@ -192,7 +213,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for det
 
 ### Development Setup
 ```bash
-git clone https://github.com/miguel/antiai.git
+git clone https://github.com/Ross-cripto/antiai.git
 cd antiai
 pip install -e ".[dev]"
 pre-commit install
@@ -200,7 +221,7 @@ pre-commit install
 
 ### Running Tests
 ```bash
-pytest tests/ -v --cov=antiai
+pytest test/ -v --cov=antiai
 ```
 
 ## 📄 License
@@ -215,16 +236,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **Author**: Miguel Rodriguez
-- **Email**: miguel@alamopscloud.com
-- **GitHub**: [@miguel](https://github.com/miguel)
+- **Author**: Rosniel Miguel Allesta Fundora
+- **Email**:r16221639@gmail.com
+- **GitHub**: [@Ross-cripto](https://github.com/Ross-cripto)
 
 ## 🔗 Links
 
-- [Documentation](https://antiai.readthedocs.io)
-- [PyPI Package](https://pypi.org/project/antiai/)
-- [Issue Tracker](https://github.com/miguel/antiai/issues)
-- [Changelog](CHANGELOG.md)
+- [Issue Tracker](https://github.com/Ross-cripto/antiai/issues)
 
 ---
 

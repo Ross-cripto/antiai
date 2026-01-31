@@ -4,7 +4,7 @@ import hashlib
 
 import numpy as np
 import pytest
-from src import InvisibleWatermark, WatermarkError
+from antiai import InvisibleWatermark, WatermarkError
 
 
 class TestInvisibleWatermark:

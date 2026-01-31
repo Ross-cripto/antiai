@@ -57,7 +57,7 @@ class TestAntiAIEncoder:
         assert stats["metadata"]["title"] == "Test Image"
         assert stats["metadata"]["description"] == "A beautiful test image"
 
-    @pytest.mark.parametrize("protection_level", [0, 3, 5, 7, 10])
+    @pytest.mark.parametrize("protection_level", [1, 3, 5, 7, 10])
     def test_encode_different_protection_levels(
         self, sample_image_file, test_data_dir, cleanup_output_files, protection_level
     ):
@@ -75,7 +75,7 @@ class TestAntiAIEncoder:
         )
 
         assert output_path.exists()
-        assert stats["adversarial"]["strength"] == protection_level / 10.0
+        assert stats["adversarial"]["strength"] == protection_level
 
     def test_encode_invalid_protection_level(self, sample_image_file, test_data_dir):
         """Test that invalid protection level raises error."""

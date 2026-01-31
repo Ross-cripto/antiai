@@ -2,8 +2,7 @@
 
 import numpy as np
 import pytest
-from src import AdversarialError, AdversarialProtection
-from src.protection import AdversarialConfig
+from antiai import AdversarialConfig, AdversarialError, AdversarialProtection
 
 
 class TestAdversarialProtection:

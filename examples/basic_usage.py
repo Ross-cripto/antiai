@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from src import AntiAIDecoder, AntiAIEncoder, ProtectionVerifier
+from antiai import AntiAIEncoder, AntiAIDecoder, ProtectionVerifier
 
 
 def create_sample_image(output_path: Path) -> None:

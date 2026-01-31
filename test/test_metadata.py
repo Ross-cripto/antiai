@@ -3,8 +3,8 @@
 import json
 
 import pytest
-from src import ValidationError
-from src.protection import AuthorInfo, CopyrightInfo, ImageMetadata, MetadataBuilder, ProtectionInfo
+from antiai import ValidationError
+from antiai.protection import AuthorInfo, CopyrightInfo, ImageMetadata, MetadataBuilder, ProtectionInfo
 
 
 

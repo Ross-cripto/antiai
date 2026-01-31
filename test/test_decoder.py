@@ -2,7 +2,7 @@
 
 import pytest
 from PIL import Image
-from src import AntiAIDecoder, AntiAIEncoder, IntegrityError, InvalidHeaderError
+from antiai import AntiAIDecoder, AntiAIEncoder, IntegrityError, InvalidHeaderError
 
 
 class TestAntiAIDecoder:

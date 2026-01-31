@@ -7,8 +7,8 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from src import AntiAIEncoder, AntiAIDecoder, ProtectionVerifier
-from src.core.format_spec import SIGNATURE_SIZE
+from antiai import AntiAIEncoder, AntiAIDecoder, ProtectionVerifier
+from antiai.core.format_spec import SIGNATURE_SIZE
 
 
 class TestEncodeDecode:
